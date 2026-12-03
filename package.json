@@ -1,0 +1,15 @@
+{
+  "name": "grandma-makefun-04dec",
+  "version": "1.0.0",
+  "description": "Explain make.fun to a Grandma — one warm, funny line under 280 characters.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
